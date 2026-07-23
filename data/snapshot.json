@@ -1,0 +1,1166 @@
+{
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-07-22T00:00:00Z",
+  "generated_by": "migrate-legacy",
+  "marketing_year": "2026/27",
+  "prior_year": "2025/26",
+  "release": {
+   "id": "WASDE-673",
+   "date": "2026-07-10",
+   "next": "2026-08-12"
+  },
+  "sources": [
+   "USDA PSD Online",
+   "USDA WASDE",
+   "European Commission STO"
+  ],
+  "complete": true
+ },
+ "regions": {
+  "world": {
+   "title": "World production",
+   "crops": [
+    {
+     "name": "Total grains",
+     "value": 2949.1,
+     "prior": 3013.83,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "GR",
+     "route": "#/family/grains"
+    },
+    {
+     "name": "Wheat",
+     "value": 819.97,
+     "prior": 843.77,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "WH",
+     "route": "#/commodity/wheat"
+    },
+    {
+     "name": "Coarse grains",
+     "value": 1591.95,
+     "prior": 1624.33,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "CG",
+     "route": "#/family/coarse"
+    },
+    {
+     "name": "Rice (milled)",
+     "value": 537.18,
+     "prior": 545.73,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "RI",
+     "route": "#/commodity/rice"
+    },
+    {
+     "name": "Oilseeds",
+     "value": 719.97,
+     "prior": 700.72,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "OS",
+     "route": "#/family/oilseeds"
+    },
+    {
+     "name": "Cotton",
+     "value": 117.26,
+     "prior": 121.91,
+     "unit": "m bales",
+     "publishedChange": null,
+     "icon": "CT",
+     "route": "#/commodity/cotton"
+    }
+   ]
+  },
+  "us": {
+   "title": "United States production",
+   "crops": [
+    {
+     "name": "Total grains",
+     "value": 467.06,
+     "prior": 508.41,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "GR",
+     "route": "#/family/grains"
+    },
+    {
+     "name": "Wheat",
+     "value": 41.81,
+     "prior": 54.01,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "WH",
+     "route": "#/commodity/wheat"
+    },
+    {
+     "name": "Coarse grains",
+     "value": 420.38,
+     "prior": 447.83,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "CG",
+     "route": "#/family/coarse"
+    },
+    {
+     "name": "Rice (milled)",
+     "value": 4.87,
+     "prior": 6.56,
+     "unit": "Mt",
+     "publishedChange": null,
+     "icon": "RI",
+     "route": "#/commodity/rice"
+    },
+    {
+     "name": "Soybeans",
+     "value": 4475,
+     "prior": 4262,
+     "unit": "m bu",
+     "publishedChange": null,
+     "icon": "SB",
+     "route": "#/commodity/soybean"
+    },
+    {
+     "name": "Cotton",
+     "value": 13.7,
+     "prior": 13.9,
+     "unit": "m bales",
+     "publishedChange": null,
+     "icon": "CT",
+     "route": "#/commodity/cotton"
+    }
+   ]
+  },
+  "eu": {
+   "title": "European Union production",
+   "crops": [
+    {
+     "name": "Total cereals",
+     "value": 278.1,
+     "prior": 287.3,
+     "unit": "Mt",
+     "publishedChange": -3.2,
+     "icon": "GR",
+     "route": "#/family/grains"
+    },
+    {
+     "name": "Wheat",
+     "value": null,
+     "prior": null,
+     "unit": "forecast",
+     "publishedChange": -6.2,
+     "icon": "WH",
+     "route": "#/commodity/wheat"
+    },
+    {
+     "name": "Maize",
+     "value": null,
+     "prior": null,
+     "unit": "forecast",
+     "publishedChange": 5.3,
+     "icon": "CO",
+     "route": "#/commodity/corn"
+    },
+    {
+     "name": "Oilseeds",
+     "value": 32.3,
+     "prior": 31.27,
+     "unit": "Mt",
+     "publishedChange": 3.3,
+     "icon": "OS",
+     "route": "#/family/oilseeds"
+    },
+    {
+     "name": "Sunflower",
+     "value": null,
+     "prior": null,
+     "unit": "forecast",
+     "publishedChange": 14.5,
+     "icon": "SF",
+     "route": "#/commodity/sunflower"
+    },
+    {
+     "name": "Vegetable oils",
+     "value": 16.7,
+     "prior": 15.98,
+     "unit": "Mt",
+     "publishedChange": 4.5,
+     "icon": "VO",
+     "route": "#/family/oilseeds"
+    }
+   ]
+  }
+ },
+ "families": {
+  "grains": {
+   "title": "Grains & cereals",
+   "value": "2,949.1 Mt",
+   "change": "-2.1% YoY",
+   "tone": "watch",
+   "children": [
+    {
+     "id": "wheat",
+     "name": "Wheat",
+     "value": "820.0 Mt",
+     "change": "-2.8%",
+     "signal": "Tightening",
+     "note": "U.S., EU and exporter crops decline."
+    },
+    {
+     "family": "coarse",
+     "name": "Coarse grains",
+     "value": "1,592.0 Mt",
+     "change": "-2.0%",
+     "signal": "Watch",
+     "note": "Corn represents the great majority of the complex."
+    },
+    {
+     "id": "rice",
+     "name": "Rice",
+     "value": "537.2 Mt",
+     "change": "-1.6%",
+     "signal": "Tightening",
+     "note": "U.S. output drops to a 39-year low."
+    }
+   ]
+  },
+  "coarse": {
+   "title": "Coarse grains",
+   "value": "1,592.0 Mt",
+   "change": "-2.0% YoY",
+   "tone": "watch",
+   "children": [
+    {
+     "id": "corn",
+     "name": "Corn / maize",
+     "value": "1,297.1 Mt",
+     "change": "-2.3%",
+     "signal": "Tightening",
+     "note": "U.S. and EU declines outweigh gains elsewhere."
+    },
+    {
+     "id": "barley",
+     "name": "Barley",
+     "value": "142m bu",
+     "change": "U.S. -",
+     "signal": "Mixed",
+     "note": "U.S. yield is lower; global June forecast was raised."
+    },
+    {
+     "id": "sorghum",
+     "name": "Sorghum",
+     "value": "380m bu",
+     "change": "-13.0% U.S.",
+     "signal": "Tightening",
+     "note": "Lower U.S. acreage and exports."
+    },
+    {
+     "id": "oats",
+     "name": "Oats",
+     "value": "63m bu",
+     "change": "-10.0% U.S.",
+     "signal": "Tightening",
+     "note": "A small crop with imports still important."
+    }
+   ]
+  },
+  "oilseeds": {
+   "title": "Oilseeds & vegetable oils",
+   "value": "720.0 Mt",
+   "change": "+2.7% YoY",
+   "tone": "positive",
+   "children": [
+    {
+     "id": "soybean",
+     "name": "Soybeans",
+     "value": "441.7 Mt",
+     "change": "+2.9%",
+     "signal": "Positive",
+     "note": "Record U.S. crop and larger Brazil output."
+    },
+    {
+     "id": "rapeseed",
+     "name": "Rapeseed / canola",
+     "value": "97.6 Mt",
+     "change": "+2.1%",
+     "signal": "Positive",
+     "note": "Canada steady; China, India and other producers rise."
+    },
+    {
+     "id": "sunflower",
+     "name": "Sunflowerseed",
+     "value": "62.7 Mt",
+     "change": "+13.3%",
+     "signal": "Recovery",
+     "note": "Russia, Ukraine and EU crops recover."
+    },
+    {
+     "id": "palmoil",
+     "name": "Palm oil",
+     "value": "81.4 Mt",
+     "change": "Flat",
+     "signal": "Balanced",
+     "note": "Indonesia expands; Malaysia contracts."
+    }
+   ]
+  }
+ },
+ "commodities": {
+  "soybean": {
+   "title": "Soybeans",
+   "family": "oilseeds",
+   "unit": "Million metric tonnes",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "441.7 Mt",
+     "delta": "+2.9%"
+    },
+    {
+     "label": "Global crush",
+     "value": "384.2 Mt",
+     "delta": "+3.1%"
+    },
+    {
+     "label": "World exports",
+     "value": "190.4 Mt",
+     "delta": "+1.8%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "124.2 Mt",
+     "delta": "-0.9%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 441.7,
+     "prior": 429.46,
+     "imports": 189.27,
+     "use": 441.72,
+     "exports": 190.41,
+     "stocks": 124.17
+    },
+    {
+     "name": "United States",
+     "production": 121.79,
+     "prior": 115.99,
+     "imports": 0.68,
+     "use": 77.84,
+     "exports": 45.18,
+     "stocks": 8.44
+    },
+    {
+     "name": "Brazil",
+     "production": 186,
+     "prior": 180,
+     "imports": 0.8,
+     "use": 69.6,
+     "exports": 118,
+     "stocks": 36.89
+    },
+    {
+     "name": "Argentina",
+     "production": 50,
+     "prior": 50,
+     "imports": 6.5,
+     "use": 49.9,
+     "exports": 6.2,
+     "stocks": 24.22
+    },
+    {
+     "name": "China",
+     "production": 21,
+     "prior": 20.9,
+     "imports": 115,
+     "use": 136,
+     "exports": 0.1,
+     "stocks": 44.27
+    },
+    {
+     "name": "European Union",
+     "production": 2.98,
+     "prior": 2.85,
+     "imports": 13.2,
+     "use": 16.02,
+     "exports": 0.25,
+     "stocks": 1.46
+    },
+    {
+     "name": "Paraguay",
+     "production": 11.1,
+     "prior": 12.1,
+     "imports": 0.02,
+     "use": 3.73,
+     "exports": 7.35,
+     "stocks": 0.52
+    }
+   ]
+  },
+  "corn": {
+   "title": "Corn / maize",
+   "family": "coarse",
+   "unit": "Million metric tonnes",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "1,297.1 Mt",
+     "delta": "-2.3%"
+    },
+    {
+     "label": "World use",
+     "value": "1,320.5 Mt",
+     "delta": "+0.4%"
+    },
+    {
+     "label": "World exports",
+     "value": "209.9 Mt",
+     "delta": "-4.9%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "275.3 Mt",
+     "delta": "-7.8%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 1297.09,
+     "prior": 1327.7,
+     "imports": 204,
+     "use": 1320.49,
+     "exports": 209.88,
+     "stocks": 275.26
+    },
+    {
+     "name": "United States",
+     "production": 406.42,
+     "prior": 432.34,
+     "imports": 0.64,
+     "use": 331.61,
+     "exports": 81.28,
+     "stocks": 45.46
+    },
+    {
+     "name": "China",
+     "production": 307,
+     "prior": 301.24,
+     "imports": 6,
+     "use": 325,
+     "exports": 0.02,
+     "stocks": 165.13
+    },
+    {
+     "name": "Brazil",
+     "production": 139,
+     "prior": 138,
+     "imports": 1.8,
+     "use": 98,
+     "exports": 44,
+     "stocks": 11.1
+    },
+    {
+     "name": "Argentina",
+     "production": 55,
+     "prior": 63,
+     "imports": 0.01,
+     "use": 17.7,
+     "exports": 38,
+     "stocks": 4.01
+    },
+    {
+     "name": "European Union",
+     "production": 53.78,
+     "prior": 56.8,
+     "imports": 22.5,
+     "use": 74.4,
+     "exports": 1.9,
+     "stocks": 5.06
+    },
+    {
+     "name": "Ukraine",
+     "production": 30,
+     "prior": 30.9,
+     "imports": 0.01,
+     "use": 7.2,
+     "exports": 23,
+     "stocks": 2.06
+    },
+    {
+     "name": "Mexico",
+     "production": 24.6,
+     "prior": 24.7,
+     "imports": 27.7,
+     "use": 53.4,
+     "exports": 0.02,
+     "stocks": 4.78
+    }
+   ]
+  },
+  "wheat": {
+   "title": "Wheat",
+   "family": "grains",
+   "unit": "Million metric tonnes",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "820.0 Mt",
+     "delta": "-2.8%"
+    },
+    {
+     "label": "World use",
+     "value": "826.2 Mt",
+     "delta": "+0.2%"
+    },
+    {
+     "label": "World exports",
+     "value": "213.1 Mt",
+     "delta": "-6.2%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "272.8 Mt",
+     "delta": "-2.2%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 819.97,
+     "prior": 843.77,
+     "imports": 208.17,
+     "use": 826.16,
+     "exports": 213.05,
+     "stocks": 272.84
+    },
+    {
+     "name": "China",
+     "production": 141,
+     "prior": 140.07,
+     "imports": 6,
+     "use": 148,
+     "exports": 1,
+     "stocks": 120.65
+    },
+    {
+     "name": "European Union",
+     "production": 136,
+     "prior": 145.11,
+     "imports": 6.5,
+     "use": 113.75,
+     "exports": 31,
+     "stocks": 14.33
+    },
+    {
+     "name": "Russia",
+     "production": 88.5,
+     "prior": 90.3,
+     "imports": 0.3,
+     "use": 41.2,
+     "exports": 47.5,
+     "stocks": 12.09
+    },
+    {
+     "name": "United States",
+     "production": 41.81,
+     "prior": 54.01,
+     "imports": 3.81,
+     "use": 29.91,
+     "exports": 21.09,
+     "stocks": 19.66
+    },
+    {
+     "name": "Canada",
+     "production": 34,
+     "prior": 39.96,
+     "imports": 0.65,
+     "use": 8.85,
+     "exports": 27.5,
+     "stocks": 4.21
+    },
+    {
+     "name": "Australia",
+     "production": 28,
+     "prior": 35.99,
+     "imports": 0.24,
+     "use": 8.65,
+     "exports": 22,
+     "stocks": 3.19
+    },
+    {
+     "name": "Ukraine",
+     "production": 24,
+     "prior": 24.1,
+     "imports": 0.1,
+     "use": 9.2,
+     "exports": 14.5,
+     "stocks": 2.53
+    },
+    {
+     "name": "Argentina",
+     "production": 21,
+     "prior": 27.92,
+     "imports": 0.01,
+     "use": 7.45,
+     "exports": 15,
+     "stocks": 2.69
+    }
+   ]
+  },
+  "rice": {
+   "title": "Rice",
+   "family": "grains",
+   "unit": "Million metric tonnes, milled basis",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "537.2 Mt",
+     "delta": "-1.6%"
+    },
+    {
+     "label": "World use",
+     "value": "542.8 Mt",
+     "delta": "+0.8%"
+    },
+    {
+     "label": "World exports",
+     "value": "62.8 Mt",
+     "delta": "+4.1%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "192.6 Mt",
+     "delta": "-2.8%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 537.18,
+     "prior": 545.73,
+     "imports": 60.2,
+     "use": 542.8,
+     "exports": 62.78,
+     "stocks": 192.58
+    },
+    {
+     "name": "India",
+     "production": 150,
+     "prior": 154.02,
+     "imports": 0,
+     "use": 128,
+     "exports": 25,
+     "stocks": 51
+    },
+    {
+     "name": "China",
+     "production": 147,
+     "prior": 146.33,
+     "imports": 3.9,
+     "use": 147.2,
+     "exports": 2.2,
+     "stocks": 107
+    },
+    {
+     "name": "Indonesia",
+     "production": 33.6,
+     "prior": 33.8,
+     "imports": 0.5,
+     "use": 35,
+     "exports": 0,
+     "stocks": 3.68
+    },
+    {
+     "name": "Vietnam",
+     "production": 26.1,
+     "prior": 26.2,
+     "imports": 3.8,
+     "use": 22.2,
+     "exports": 8.1,
+     "stocks": 2.1
+    },
+    {
+     "name": "Thailand",
+     "production": 20.3,
+     "prior": 20.7,
+     "imports": 0.05,
+     "use": 12.8,
+     "exports": 7.5,
+     "stocks": 3.85
+    },
+    {
+     "name": "Pakistan",
+     "production": 9.6,
+     "prior": 10,
+     "imports": 0.02,
+     "use": 4.7,
+     "exports": 5,
+     "stocks": 2.56
+    },
+    {
+     "name": "United States",
+     "production": 4.87,
+     "prior": 6.56,
+     "imports": 1.58,
+     "use": 4.64,
+     "exports": 2.48,
+     "stocks": 0.98
+    }
+   ]
+  },
+  "cotton": {
+   "title": "Cotton",
+   "family": null,
+   "unit": "Million 480-pound bales",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "117.3m bales",
+     "delta": "-3.8%"
+    },
+    {
+     "label": "World use",
+     "value": "122.0m bales",
+     "delta": "+1.7%"
+    },
+    {
+     "label": "World exports",
+     "value": "43.3m bales",
+     "delta": "-3.3%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "71.2m bales",
+     "delta": "-5.9%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 117.26,
+     "prior": 121.91,
+     "imports": 43.34,
+     "use": 121.95,
+     "exports": 43.34,
+     "stocks": 71.22
+    },
+    {
+     "name": "China",
+     "production": 33.5,
+     "prior": 35.8,
+     "imports": 7,
+     "use": 41.5,
+     "exports": 0.08,
+     "stocks": 35.49
+    },
+    {
+     "name": "India",
+     "production": 24,
+     "prior": 23.8,
+     "imports": 2.5,
+     "use": 26,
+     "exports": 1.5,
+     "stocks": 10.42
+    },
+    {
+     "name": "Brazil",
+     "production": 18,
+     "prior": 18.75,
+     "imports": 0.01,
+     "use": 3.4,
+     "exports": 15,
+     "stocks": 3.41
+    },
+    {
+     "name": "United States",
+     "production": 13.7,
+     "prior": 13.9,
+     "imports": 0.01,
+     "use": 1.6,
+     "exports": 12.3,
+     "stocks": 4.1
+    },
+    {
+     "name": "Pakistan",
+     "production": 5.1,
+     "prior": 5.3,
+     "imports": 5,
+     "use": 10.2,
+     "exports": 0.05,
+     "stocks": 1.9
+    },
+    {
+     "name": "Turkey",
+     "production": 2.65,
+     "prior": 3.05,
+     "imports": 4.8,
+     "use": 6.8,
+     "exports": 0.6,
+     "stocks": 1.13
+    }
+   ]
+  },
+  "rapeseed": {
+   "title": "Rapeseed / canola",
+   "family": "oilseeds",
+   "unit": "Million metric tonnes",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "97.6 Mt",
+     "delta": "+2.1%"
+    },
+    {
+     "label": "World use",
+     "value": "96.7 Mt",
+     "delta": "+3.4%"
+    },
+    {
+     "label": "World exports",
+     "value": "18.6 Mt",
+     "delta": "+0.4%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "12.2 Mt",
+     "delta": "+5.5%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 97.59,
+     "prior": 95.57,
+     "imports": 18.37,
+     "use": 96.71,
+     "exports": 18.62,
+     "stocks": 12.18
+    },
+    {
+     "name": "Canada",
+     "production": 22,
+     "prior": 22,
+     "imports": 0.15,
+     "use": 13.9,
+     "exports": 7.85,
+     "stocks": 2.83
+    },
+    {
+     "name": "European Union",
+     "production": 20.5,
+     "prior": 20.52,
+     "imports": 5.75,
+     "use": 25.88,
+     "exports": 0.5,
+     "stocks": 2.29
+    },
+    {
+     "name": "China",
+     "production": 16.2,
+     "prior": 16,
+     "imports": 4.8,
+     "use": 20.83,
+     "exports": 0,
+     "stocks": 3.81
+    },
+    {
+     "name": "India",
+     "production": 12.4,
+     "prior": 12,
+     "imports": 0,
+     "use": 12.43,
+     "exports": 0,
+     "stocks": 0.54
+    }
+   ]
+  },
+  "sunflower": {
+   "title": "Sunflowerseed",
+   "family": "oilseeds",
+   "unit": "Million metric tonnes",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "62.7 Mt",
+     "delta": "+13.3%"
+    },
+    {
+     "label": "World crush/use",
+     "value": "61.0 Mt",
+     "delta": "+11.5%"
+    },
+    {
+     "label": "Sunflower oil",
+     "value": "23.6 Mt",
+     "delta": "+11.7%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "4.2 Mt",
+     "delta": "+46.1%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 62.66,
+     "prior": 55.28,
+     "imports": 3.4,
+     "use": 60.99,
+     "exports": 3.7,
+     "stocks": 4.2
+    },
+    {
+     "name": "Russia",
+     "production": 20.7,
+     "prior": 17.5,
+     "imports": 0.05,
+     "use": 19.38,
+     "exports": 0.6,
+     "stocks": 1.52
+    },
+    {
+     "name": "Ukraine",
+     "production": 13,
+     "prior": 11,
+     "imports": 0.03,
+     "use": 12.78,
+     "exports": 0.1,
+     "stocks": 0.31
+    },
+    {
+     "name": "European Union",
+     "production": 9.8,
+     "prior": 8.66,
+     "imports": 1.1,
+     "use": 10.22,
+     "exports": 0.12,
+     "stocks": 0.57
+    },
+    {
+     "name": "Argentina",
+     "production": 8,
+     "prior": 7.4,
+     "imports": 0,
+     "use": 6.8,
+     "exports": 1,
+     "stocks": 0.94
+    },
+    {
+     "name": "Turkey",
+     "production": 1.68,
+     "prior": 1.25,
+     "imports": 1,
+     "use": 2.55,
+     "exports": 0.1,
+     "stocks": 0.18
+    }
+   ]
+  },
+  "palmoil": {
+   "title": "Palm oil",
+   "family": "oilseeds",
+   "unit": "Million metric tonnes",
+   "metrics": [
+    {
+     "label": "World production",
+     "value": "81.4 Mt",
+     "delta": "Flat"
+    },
+    {
+     "label": "World use",
+     "value": "79.7 Mt",
+     "delta": "+1.5%"
+    },
+    {
+     "label": "World exports",
+     "value": "45.7 Mt",
+     "delta": "-0.2%"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "15.1 Mt",
+     "delta": "-3.2%"
+    }
+   ],
+   "countries": [
+    {
+     "name": "World",
+     "production": 81.44,
+     "prior": 81.46,
+     "imports": 43.38,
+     "use": 79.67,
+     "exports": 45.66,
+     "stocks": 15.05
+    },
+    {
+     "name": "Indonesia",
+     "production": 47.5,
+     "prior": 46.7,
+     "imports": 0,
+     "use": 23.38,
+     "exports": 24.15,
+     "stocks": 4.47
+    },
+    {
+     "name": "Malaysia",
+     "production": 19.6,
+     "prior": 20.2,
+     "imports": 0,
+     "use": 4.27,
+     "exports": 15.8,
+     "stocks": 2.46
+    },
+    {
+     "name": "Thailand",
+     "production": 3.72,
+     "prior": 3.9,
+     "imports": 0,
+     "use": 2.89,
+     "exports": 1,
+     "stocks": 0.41
+    },
+    {
+     "name": "Colombia",
+     "production": 2,
+     "prior": 2,
+     "imports": 0,
+     "use": 1.67,
+     "exports": 0.43,
+     "stocks": 0.76
+    },
+    {
+     "name": "Nigeria",
+     "production": 1.5,
+     "prior": 1.5,
+     "imports": 0,
+     "use": 2.02,
+     "exports": 0,
+     "stocks": null
+    }
+   ]
+  },
+  "barley": {
+   "title": "Barley",
+   "family": "coarse",
+   "unit": "Million bushels",
+   "metrics": [
+    {
+     "label": "U.S. production",
+     "value": "142m bu",
+     "delta": "0.7%"
+    },
+    {
+     "label": "Imports",
+     "value": "8m bu",
+     "delta": "2026/27"
+    },
+    {
+     "label": "Domestic use",
+     "value": "145m bu",
+     "delta": "2026/27"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "63m bu",
+     "delta": "2026/27"
+    }
+   ],
+   "countries": [
+    {
+     "name": "United States",
+     "production": 142,
+     "prior": 141,
+     "imports": 8,
+     "use": 145,
+     "exports": 9,
+     "stocks": 63
+    }
+   ]
+  },
+  "sorghum": {
+   "title": "Sorghum",
+   "family": "coarse",
+   "unit": "Million bushels",
+   "metrics": [
+    {
+     "label": "U.S. production",
+     "value": "380m bu",
+     "delta": "-13.0%"
+    },
+    {
+     "label": "Imports",
+     "value": "0m bu",
+     "delta": "2026/27"
+    },
+    {
+     "label": "Domestic use",
+     "value": "175m bu",
+     "delta": "2026/27"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "37m bu",
+     "delta": "2026/27"
+    }
+   ],
+   "countries": [
+    {
+     "name": "United States",
+     "production": 380,
+     "prior": 437,
+     "imports": 0,
+     "use": 175,
+     "exports": 205,
+     "stocks": 37
+    }
+   ]
+  },
+  "oats": {
+   "title": "Oats",
+   "family": "coarse",
+   "unit": "Million bushels",
+   "metrics": [
+    {
+     "label": "U.S. production",
+     "value": "63m bu",
+     "delta": "-10.0%"
+    },
+    {
+     "label": "Imports",
+     "value": "72m bu",
+     "delta": "2026/27"
+    },
+    {
+     "label": "Domestic use",
+     "value": "133m bu",
+     "delta": "2026/27"
+    },
+    {
+     "label": "Ending stocks",
+     "value": "32m bu",
+     "delta": "2026/27"
+    }
+   ],
+   "countries": [
+    {
+     "name": "United States",
+     "production": 63,
+     "prior": 70,
+     "imports": 72,
+     "use": 133,
+     "exports": 2,
+     "stocks": 32
+    }
+   ]
+  }
+ },
+ "revisions": []
+}

@@ -1,0 +1,409 @@
+{
+ "regions": {
+  "world": {
+   "unit": "Production in million metric tonnes unless noted. YoY compares 2026/27 forecast with 2025/26 estimate. Select any card for the full outlook."
+  },
+  "us": {
+   "unit": "USDA forecasts. Production in million metric tonnes except soybeans (million bushels) and cotton (million 480-lb bales). Select a card to drill down."
+  },
+  "eu": {
+   "unit": "European Commission Spring 2026 Short-term Outlook. Published YoY changes are shown; prior values are derived where the summary omits a level."
+  }
+ },
+ "families": {
+  "grains": {
+   "kicker": "GLOBAL GRAIN COMPLEX",
+   "headline": "Large harvest, tighter cushion",
+   "summary": "USDA expects total grain output to fall below last season while use continues to expand. The result is a 35.5 Mt draw in ending stocks, led by tighter wheat and coarse-grain balances.",
+   "facts": [
+    "Output is 35.5 Mt below forecast use",
+    "Ending stocks fall 4.4% to 771.6 Mt",
+    "Next USDA WASDE: 12 Aug 2026"
+   ],
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "sourceLabel": "USDA WASDE 673 · 10 Jul 2026"
+  },
+  "coarse": {
+   "kicker": "FEED GRAINS",
+   "headline": "Corn drives the entire complex",
+   "summary": "Coarse grains include corn, barley, sorghum, oats, rye, millet and mixed grain. Corn is the dominant crop and the main reason global output is forecast lower in 2026/27.",
+   "facts": [
+    "Corn is about 81% of projected coarse-grain output",
+    "Global ending stocks fall 7.2%",
+    "U.S. corn acreage falls from last season"
+   ],
+   "source": "https://www.ers.usda.gov/topics/crops/corn-and-other-feed-grains/market-outlook",
+   "sourceLabel": "USDA ERS Feed Outlook / WASDE"
+  },
+  "oilseeds": {
+   "kicker": "OIL CROP COMPLEX",
+   "headline": "The clearest growth pocket",
+   "summary": "World oilseed production is forecast at a record 720.0 Mt. Soybean acreage expands in the U.S.; sunflowerseed rebounds sharply; rapeseed supply grows; palm oil is almost flat.",
+   "facts": [
+    "Global oilseed use rises faster than output",
+    "U.S. soybean and canola crops are records",
+    "China soybean imports rise to 115 Mt"
+   ],
+   "source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+   "sourceLabel": "USDA FAS Oilseeds · Jul 2026"
+  }
+ },
+ "commodities": {
+  "soybean": {
+   "kicker": "OILSEED BALANCE SHEET",
+   "status": "Supply growth / strong demand",
+   "summary": "A record U.S. crop and larger Brazilian output lift world supply, but global crush and Chinese imports also expand. USDA expects use to slightly exceed production and ending stocks to edge lower.",
+   "drivers": [
+    {
+     "tone": "positive",
+     "title": "Record U.S. crop",
+     "body": "Production reaches 4.475bn bushels as planted area rises 5%."
+    },
+    {
+     "tone": "watch",
+     "title": "China demand",
+     "body": "Imports reach 115 Mt and crush rises to 111 Mt."
+    },
+    {
+     "tone": "neutral",
+     "title": "Stocks",
+     "body": "Global ending stocks fall 1.2 Mt despite larger output."
+    }
+   ],
+   "notes": {
+    "World": "Use slightly exceeds output; stocks ease.",
+    "United States": "Record crop on 85.4m planted acres; exports increase.",
+    "Brazil": "Largest producer and exporter; another record forecast.",
+    "Argentina": "Crush hub; imports beans and exports products.",
+    "China": "Imports rise as crush reaches 111 Mt.",
+    "European Union": "Highly import-dependent for high-protein feed.",
+    "Paraguay": "Output declines but exportable surplus remains large."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/publications/115084",
+   "sourceLabel": "USDA WASDE 673 & ERS Oil Crops Outlook · Jul 2026"
+  },
+  "corn": {
+   "kicker": "COARSE GRAIN BALANCE SHEET",
+   "status": "Tighter global balance",
+   "summary": "World corn production falls 30.6 Mt from last season. The U.S. remains the largest producer and exporter, but a smaller crop and strong exports pull world ending stocks lower.",
+   "drivers": [
+    {
+     "tone": "watch",
+     "title": "Stocks draw",
+     "body": "World ending stocks fall 23.4 Mt year on year."
+    },
+    {
+     "tone": "negative",
+     "title": "U.S. production",
+     "body": "Output drops 6.0% with less harvested area."
+    },
+    {
+     "tone": "positive",
+     "title": "Trade support",
+     "body": "U.S. July export forecast was raised to 81.3 Mt."
+    }
+   ],
+   "notes": {
+    "World": "Use exceeds output by 23.4 Mt.",
+    "United States": "Smaller crop, but exports remain the global benchmark.",
+    "China": "Production rises, yet domestic use remains larger.",
+    "Brazil": "Large second crop supports 44 Mt of exports.",
+    "Argentina": "Output falls 12.7%, tightening export availability.",
+    "European Union": "Production falls and imports rise to 22.5 Mt.",
+    "Ukraine": "About three quarters of supply is directed to export.",
+    "Mexico": "Imports exceed domestic production."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/topics/crops/corn-and-other-feed-grains/market-outlook",
+   "sourceLabel": "USDA WASDE 673 & ERS Feed Outlook"
+  },
+  "wheat": {
+   "kicker": "GLOBAL WHEAT BALANCE",
+   "status": "Tightening",
+   "summary": "The world wheat crop declines while consumption reaches a record. The steepest pressure comes from the United States, where production is down 22.6% and Hard Red Winter output is the smallest since 1957/58.",
+   "drivers": [
+    {
+     "tone": "negative",
+     "title": "U.S. supply shock",
+     "body": "Harvested area falls and all wheat classes show declines."
+    },
+    {
+     "tone": "watch",
+     "title": "Exporter concentration",
+     "body": "Russia, EU, Canada, Australia and U.S. drive trade availability."
+    },
+    {
+     "tone": "neutral",
+     "title": "China stocks",
+     "body": "Large China-held stocks are not equivalent to freely traded supply."
+    }
+   ],
+   "notes": {
+    "World": "Consumption exceeds output and stocks decline.",
+    "China": "Holds 44% of world wheat stocks.",
+    "European Union": "Crop falls from an exceptional prior season.",
+    "Russia": "Remains the leading exporter in USDA's balance.",
+    "United States": "Production -22.6%; ending stocks at a three-year low.",
+    "Canada": "Lower output and exports than last season.",
+    "Australia": "Returns toward trend after a large crop.",
+    "Ukraine": "Stable crop with sizeable export share.",
+    "Argentina": "Production falls nearly one quarter."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/topics/crops/wheat/market-outlook",
+   "sourceLabel": "USDA WASDE 673 & Wheat Outlook"
+  },
+  "rice": {
+   "kicker": "MILLED RICE BALANCE",
+   "status": "Modestly tighter",
+   "summary": "Global production slips while use rises. India remains the largest exporter and China the largest stockholder. U.S. output is forecast at a 39-year low after planted area fell sharply.",
+   "drivers": [
+    {
+     "tone": "negative",
+     "title": "U.S. acreage",
+     "body": "All-rice planted area is the smallest in decades."
+    },
+    {
+     "tone": "positive",
+     "title": "India buffer",
+     "body": "Large production and stocks support export availability."
+    },
+    {
+     "tone": "watch",
+     "title": "Stock concentration",
+     "body": "China and India hold most global rice stocks."
+    }
+   ],
+   "notes": {
+    "World": "Use exceeds production by 5.6 Mt.",
+    "India": "Largest exporter with substantial stocks.",
+    "China": "Holds more than half of global ending stocks.",
+    "Indonesia": "Domestic use exceeds production.",
+    "Vietnam": "Major exporter with a stable crop.",
+    "Thailand": "Export availability remains robust.",
+    "Pakistan": "More than half of output is exported.",
+    "United States": "Production -25.8%; imports at a record."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/topics/crops/rice/market-outlook",
+   "sourceLabel": "USDA WASDE 673 & Rice Outlook"
+  },
+  "cotton": {
+   "kicker": "GLOBAL FIBRE BALANCE",
+   "status": "Stocks tightening",
+   "summary": "Global mill use is forecast above production. Output falls across most major producers, while demand rises to its second-highest level in nine years.",
+   "drivers": [
+    {
+     "tone": "positive",
+     "title": "Mill demand",
+     "body": "World use rises 2% and exceeds output."
+    },
+    {
+     "tone": "negative",
+     "title": "Broad crop decline",
+     "body": "Most major producers are lower outside India."
+    },
+    {
+     "tone": "watch",
+     "title": "China share",
+     "body": "China holds roughly half of global stocks."
+    }
+   ],
+   "notes": {
+    "World": "Use exceeds production by 4.7m bales.",
+    "China": "Largest consumer and stockholder.",
+    "India": "Only major producer forecast slightly higher.",
+    "Brazil": "Export-oriented; second only to U.S. in exports.",
+    "United States": "Nearly 90% of crop is forecast for export.",
+    "Pakistan": "Imports almost match domestic production.",
+    "Turkey": "Production declines and import need stays high."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/topics/crops/cotton-and-wool/market-outlook",
+   "sourceLabel": "USDA WASDE 673 & Cotton Outlook"
+  },
+  "rapeseed": {
+   "kicker": "RAPESEED COMPLEX",
+   "status": "Supply expanding",
+   "summary": "World rapeseed production rises to 97.6 Mt. Canada is steady at a high level, while China and India expand. The U.S. canola crop reaches a record on a 27% jump in planted area.",
+   "drivers": [
+    {
+     "tone": "positive",
+     "title": "U.S. record",
+     "body": "Canola output reaches 5.4bn lb on record acreage."
+    },
+    {
+     "tone": "positive",
+     "title": "Crush demand",
+     "body": "Canada and U.S. capacity supports oil and meal demand."
+    },
+    {
+     "tone": "watch",
+     "title": "EU dependence",
+     "body": "EU production is flat and imports remain necessary."
+    }
+   ],
+   "notes": {
+    "World": "Production expands, but use grows faster.",
+    "Canada": "Stable crop; crush expands and exports ease.",
+    "European Union": "Large import requirement supports Black Sea/Canada trade.",
+    "China": "Production and imports both increase.",
+    "India": "Higher crop is absorbed domestically."
+   },
+   "source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+   "source2": "https://www.ers.usda.gov/publications/115084",
+   "sourceLabel": "USDA FAS & ERS Oil Crops Outlook · Jul 2026"
+  },
+  "sunflower": {
+   "kicker": "SUNFLOWER COMPLEX",
+   "status": "Strong recovery",
+   "summary": "World sunflowerseed production rebounds 13.3%. Russia leads the increase, with Ukraine and the EU also recovering. Higher seed supply lifts oil output by 11.7%.",
+   "drivers": [
+    {
+     "tone": "positive",
+     "title": "Russia area",
+     "body": "Harvested area rises to 12m hectares."
+    },
+    {
+     "tone": "positive",
+     "title": "Oil recovery",
+     "body": "World sunflower oil output rises 2.5 Mt."
+    },
+    {
+     "tone": "watch",
+     "title": "European heat",
+     "body": "Dry, hot weather cut France's yield outlook."
+    }
+   ],
+   "notes": {
+    "World": "Broad recovery after a smaller prior crop.",
+    "Russia": "Higher area makes Russia the growth leader.",
+    "Ukraine": "Recovery, though acreage is below earlier expectations.",
+    "European Union": "Heat trims yield, but output remains 13.2% higher.",
+    "Argentina": "Higher output and exports.",
+    "Turkey": "Imports supplement a recovering domestic crop."
+   },
+   "source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+   "source2": "https://www.ers.usda.gov/publications/115084",
+   "sourceLabel": "USDA FAS & ERS Oil Crops Outlook · Jul 2026"
+  },
+  "palmoil": {
+   "kicker": "PALM OIL BALANCE",
+   "status": "Broadly balanced",
+   "summary": "World production is virtually unchanged. Indonesia's increase is mostly offset by lower Malaysian and Thai output. Consumption continues to rise and ending stocks edge lower.",
+   "drivers": [
+    {
+     "tone": "positive",
+     "title": "Indonesia growth",
+     "body": "Maturing trees and improved seed support output."
+    },
+    {
+     "tone": "negative",
+     "title": "Malaysia decline",
+     "body": "Production drops 3.0% from last season."
+    },
+    {
+     "tone": "watch",
+     "title": "Biofuel demand",
+     "body": "Domestic mandates influence availability and trade."
+    }
+   ],
+   "notes": {
+    "World": "Consumption growth keeps the balance firm.",
+    "Indonesia": "Output +1.7%; supplies 53% of world exports.",
+    "Malaysia": "Production and exports both decline.",
+    "Thailand": "Smaller crop and lower ending stocks.",
+    "Colombia": "Stable production with modest export growth.",
+    "Nigeria": "Domestic use exceeds local production."
+   },
+   "source": "https://apps.fas.usda.gov/psdonline/circulars/oilseeds.pdf",
+   "source2": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Oilseeds+and+Products+Annual_Jakarta_Indonesia_ID2026-0013",
+   "sourceLabel": "USDA FAS Oilseeds · Jul 2026"
+  },
+  "barley": {
+   "kicker": "U.S. FEED GRAIN BALANCE",
+   "status": "Specialist market",
+   "summary": "U.S. yield is forecast lower at 75.9 bu/acre; world barley was revised higher in June.",
+   "drivers": [
+    {
+     "tone": "watch",
+     "title": "Small market",
+     "body": "Supply changes can be large in percentage terms."
+    },
+    {
+     "tone": "neutral",
+     "title": "Corn linkage",
+     "body": "Prices and feed demand tend to track corn."
+    },
+    {
+     "tone": "watch",
+     "title": "Trade",
+     "body": "A small number of buyers can dominate exports."
+    }
+   ],
+   "notes": {
+    "United States": "U.S. yield is forecast lower at 75.9 bu/acre; world barley was revised higher in June."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/topics/crops/corn-and-other-feed-grains/market-outlook",
+   "sourceLabel": "USDA WASDE 673 & ERS Feed Outlook"
+  },
+  "sorghum": {
+   "kicker": "U.S. FEED GRAIN BALANCE",
+   "status": "Specialist market",
+   "summary": "U.S. production falls 13.0%; exports remain heavily dependent on China.",
+   "drivers": [
+    {
+     "tone": "watch",
+     "title": "Small market",
+     "body": "Supply changes can be large in percentage terms."
+    },
+    {
+     "tone": "neutral",
+     "title": "Corn linkage",
+     "body": "Prices and feed demand tend to track corn."
+    },
+    {
+     "tone": "watch",
+     "title": "Trade",
+     "body": "A small number of buyers can dominate exports."
+    }
+   ],
+   "notes": {
+    "United States": "U.S. production falls 13.0%; exports remain heavily dependent on China."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/topics/crops/corn-and-other-feed-grains/market-outlook",
+   "sourceLabel": "USDA WASDE 673 & ERS Feed Outlook"
+  },
+  "oats": {
+   "kicker": "U.S. FEED GRAIN BALANCE",
+   "status": "Specialist market",
+   "summary": "U.S. imports exceed production and ending stocks are stable year on year.",
+   "drivers": [
+    {
+     "tone": "watch",
+     "title": "Small market",
+     "body": "Supply changes can be large in percentage terms."
+    },
+    {
+     "tone": "neutral",
+     "title": "Corn linkage",
+     "body": "Prices and feed demand tend to track corn."
+    },
+    {
+     "tone": "watch",
+     "title": "Trade",
+     "body": "A small number of buyers can dominate exports."
+    }
+   ],
+   "notes": {
+    "United States": "U.S. imports exceed production and ending stocks are stable year on year."
+   },
+   "source": "https://www.usda.gov/oce/commodity/wasde/wasde0726.txt",
+   "source2": "https://www.ers.usda.gov/topics/crops/corn-and-other-feed-grains/market-outlook",
+   "sourceLabel": "USDA WASDE 673 & ERS Feed Outlook"
+  }
+ }
+}

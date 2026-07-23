@@ -1,0 +1,52 @@
+{
+  "api_base": "https://apps.fas.usda.gov/PSDOnlineDataServices/api",
+  "marketing_year": 2026,
+  "prior_year": 2025,
+
+  "_comment_attributes": "Keys are our schema fields; values are PSD attribute names resolved to IDs at runtime via the lookup endpoint. Do not hardcode numeric attribute IDs here - they differ per commodity group.",
+  "attributes": {
+    "production": "Production",
+    "imports": "Imports",
+    "use": "Domestic Consumption",
+    "exports": "Exports",
+    "stocks": "Ending Stocks"
+  },
+
+  "_comment_codes": "PSD commodity codes. Verify with --verify-codes before trusting; the script resolves names against the live lookup and aborts on mismatch.",
+  "commodities": {
+    "wheat":      { "code": "0410000", "name": "Wheat",                  "family": "grains",   "unit": "Million metric tonnes" },
+    "corn":       { "code": "0440000", "name": "Corn",                   "family": "coarse",   "unit": "Million metric tonnes" },
+    "rice":       { "code": "0422110", "name": "Rice, Milled",           "family": "grains",   "unit": "Million metric tonnes, milled basis" },
+    "barley":     { "code": "0430000", "name": "Barley",                 "family": "coarse",   "unit": "Million metric tonnes" },
+    "sorghum":    { "code": "0459100", "name": "Sorghum",                "family": "coarse",   "unit": "Million metric tonnes" },
+    "oats":       { "code": "0452000", "name": "Oats",                   "family": "coarse",   "unit": "Million metric tonnes" },
+    "soybean":    { "code": "2222000", "name": "Oilseed, Soybean",       "family": "oilseeds", "unit": "Million metric tonnes" },
+    "rapeseed":   { "code": "2226000", "name": "Oilseed, Rapeseed",      "family": "oilseeds", "unit": "Million metric tonnes" },
+    "sunflower":  { "code": "2224000", "name": "Oilseed, Sunflowerseed", "family": "oilseeds", "unit": "Million metric tonnes" },
+    "palmoil":    { "code": "4243000", "name": "Oil, Palm",              "family": "oilseeds", "unit": "Million metric tonnes" },
+    "cotton":     { "code": "2631000", "name": "Cotton",                 "family": null,       "unit": "Million 480-pound bales" }
+  },
+
+  "_comment_countries": "Rows kept per commodity, in display order. 'World' is fetched from the world endpoint. Anything not listed is dropped.",
+  "countries": {
+    "wheat":     ["World", "European Union", "China", "India", "Russia", "United States", "Australia", "Canada", "Argentina"],
+    "corn":      ["World", "United States", "China", "Brazil", "European Union", "Argentina", "Ukraine", "India"],
+    "rice":      ["World", "China", "India", "Bangladesh", "Indonesia", "Vietnam", "Thailand", "United States"],
+    "barley":    ["World", "United States"],
+    "sorghum":   ["World", "United States"],
+    "oats":      ["World", "United States"],
+    "soybean":   ["World", "United States", "Brazil", "Argentina", "China", "European Union", "Paraguay"],
+    "rapeseed":  ["World", "Canada", "European Union", "China", "India"],
+    "sunflower": ["World", "Russia", "Ukraine", "European Union", "Argentina"],
+    "palmoil":   ["World", "Indonesia", "Malaysia", "Thailand", "Colombia", "Nigeria"],
+    "cotton":    ["World", "China", "India", "Brazil", "United States", "Pakistan", "Australia"]
+  },
+
+  "_comment_sanity": "Ingest aborts rather than overwrites if any check fails.",
+  "sanity": {
+    "max_yoy_move_pct": 60,
+    "min_rows_per_commodity": 2,
+    "min_commodities_present": 9,
+    "require_world_row": true
+  }
+}

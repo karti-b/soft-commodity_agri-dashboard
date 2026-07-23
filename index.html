@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A source-led global harvest outlook compiled from USDA, European Commission, JRC MARS and FAO AMIS reports.">
+  <title>FieldSignal — Global Harvest Outlook</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Primary navigation">
+    <a class="brand" href="#top" aria-label="FieldSignal home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>FieldSignal</span>
+    </a>
+    <nav>
+      <a class="nav-link active" href="#overview"><span aria-hidden="true">⌂</span> Overview</a>
+      <a class="nav-link" href="#outlook"><span aria-hidden="true">◫</span> Crop outlook</a>
+      <a class="nav-link" href="#drivers"><span aria-hidden="true">◎</span> Risk monitor</a>
+      <a class="nav-link" href="#regions"><span aria-hidden="true">⌖</span> Regions</a>
+      <a class="nav-link" href="#revisions"><span aria-hidden="true">∆</span> Revisions</a>
+      <a class="nav-link" href="#sources"><span aria-hidden="true">↗</span> Reports</a>
+    </nav>
+    <div class="side-note">
+      <span class="pulse"></span>
+      <p><strong>Next watch</strong><br>JRC MARS Europe<br>27 Jul 2026</p>
+    </div>
+    <p class="side-meta">Snapshot<br><strong>22 Jul 2026</strong></p>
+  </aside>
+
+  <main id="top">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">GLOBAL AGRICULTURE INTELLIGENCE</p>
+        <h1 id="topbarTitle">Harvest outlook</h1>
+      </div>
+      <div class="top-actions">
+        <span class="status"><i></i> Reports current</span>
+        <button class="icon-button" id="themeToggle" aria-label="Toggle colour theme" title="Toggle colour theme">◐</button>
+      </div>
+    </header>
+
+    <div id="overviewView">
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <span class="season-pill">2026/27 marketing year</span>
+        <h2>A tighter grain year,<br><em>with a few bright fields.</em></h2>
+        <p>Global grain production is expected to ease from last season’s record. U.S. wheat and rice carry the sharpest cuts, while oilseeds and EU maize offer pockets of growth.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#outlook">Explore the outlook <span>↓</span></a>
+          <a class="button ghost" href="#sources">View source reports</a>
+        </div>
+      </div>
+      <div class="hero-stat" aria-label="World grain forecast summary">
+        <p>WORLD TOTAL GRAINS</p>
+        <strong>2,949.1</strong><span>million tonnes</span>
+        <div class="hero-delta down">↓ 2.1% <small>year on year</small></div>
+        <div class="mini-bars" aria-hidden="true">
+          <i style="height:45%"></i><i style="height:54%"></i><i style="height:50%"></i><i style="height:68%"></i><i style="height:62%"></i><i style="height:83%"></i><i style="height:72%"></i>
+        </div>
+        <p class="stat-source">USDA WASDE · 10 Jul 2026</p>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Key signals">
+      <article><span class="signal-icon negative">↘</span><div><p>Primary concern</p><strong>U.S. wheat</strong><small>Production −22.6% YoY</small></div></article>
+      <article><span class="signal-icon positive">↗</span><div><p>Growth leader</p><strong>EU sunflower</strong><small>Production +14.5% YoY</small></div></article>
+      <article><span class="signal-icon neutral">≈</span><div><p>Weather signal</p><strong>EU broadly fair</strong><small>Dryness risk is rising</small></div></article>
+      <article><span class="signal-icon warning">!</span><div><p>Stocks watch</p><strong>World grains</strong><small>Ending stocks −4.4% YoY</small></div></article>
+    </section>
+
+    <section class="section" id="outlook">
+      <div class="section-head">
+        <div><p class="eyebrow">PRODUCTION PULSE</p><h2>What the harvest looks like</h2></div>
+        <div class="segmented" role="group" aria-label="Select region">
+          <button class="region-button active" data-region="world">World</button>
+          <button class="region-button" data-region="us">United States</button>
+          <button class="region-button" data-region="eu">European Union</button>
+        </div>
+      </div>
+      <div class="outlook-layout">
+        <div>
+          <div class="crop-grid" id="cropGrid" aria-live="polite"></div>
+          <p class="unit-note" id="unitNote">Production in million metric tonnes unless noted. YoY compares 2026/27 forecast with 2025/26 estimate.</p>
+        </div>
+        <article class="chart-card">
+          <div class="card-head"><div><p class="eyebrow">YEAR-ON-YEAR CHANGE</p><h3 id="chartTitle">World production</h3></div><span class="legend"><i></i> 2026/27</span></div>
+          <canvas id="changeChart" width="720" height="430" role="img" aria-label="Year-on-year production change by commodity"></canvas>
+          <div class="chart-fallback" id="chartFallback"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section narrative" id="drivers">
+      <div class="section-head">
+        <div><p class="eyebrow">READ-THROUGH</p><h2>The signals behind the numbers</h2></div>
+        <p class="section-intro">A concise analyst view of the latest official forecasts—not a price recommendation.</p>
+      </div>
+      <div class="story-grid">
+        <article class="lead-story">
+          <div class="story-number">01</div>
+          <div><span class="tag red">SUPPLY RISK</span><h3>U.S. wheat supply tightens sharply</h3><p>Production is forecast at 41.8 Mt, down 22.6% year on year. Ending stocks fall to 722 million bushels, a three-year low; Hard Red Winter is expected to be the smallest crop since 1957/58.</p><a href="https://www.ers.usda.gov/topics/crops/wheat/market-outlook" target="_blank" rel="noreferrer">USDA analysis ↗</a></div>
+        </article>
+        <div class="story-stack">
+          <article><div class="story-number">02</div><div><span class="tag green">OFFSET</span><h3>Oilseeds remain the growth pocket</h3><p>World oilseed output rises 2.7%, while a record 4.475bn-bushel U.S. soybean crop is supported by higher acreage.</p></div></article>
+          <article><div class="story-number">03</div><div><span class="tag amber">WEATHER</span><h3>Europe is fair, not risk-free</h3><p>JRC sees yields just above the five-year average, but dry spring conditions and May heat reduced prospects in parts of Europe.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="regions">
+      <div class="section-head">
+        <div><p class="eyebrow">REGIONAL SCORECARD</p><h2>Where conditions are shifting</h2></div>
+        <p class="as-of">ASSESSMENT AS OF 22 JUL 2026</p>
+      </div>
+      <div class="region-table-wrap">
+        <table>
+          <thead><tr><th>Region</th><th>Headline crop</th><th>2026/27 production</th><th>YoY</th><th>Outlook</th><th>What matters now</th></tr></thead>
+          <tbody>
+            <tr><td><strong>World</strong><small>USDA aggregate</small></td><td>Total grains</td><td>2,949.1 Mt</td><td class="negative-text">−2.1%</td><td><span class="outlook-badge watch">Watch</span></td><td>Use is forecast above output; stocks tighten.</td></tr>
+            <tr><td><strong>United States</strong><small>USDA WASDE</small></td><td>Wheat</td><td>41.8 Mt</td><td class="negative-text">−22.6%</td><td><span class="outlook-badge risk">At risk</span></td><td>HRW crop and falling ending stocks.</td></tr>
+            <tr><td><strong>European Union</strong><small>EC Short-term Outlook</small></td><td>Total cereals</td><td>278.1 Mt</td><td class="negative-text">−3.2%</td><td><span class="outlook-badge fair">Fair</span></td><td>Average yields; rising heat and moisture stress.</td></tr>
+            <tr><td><strong>European Union</strong><small>EC Short-term Outlook</small></td><td>Oilseeds</td><td>32.3 Mt</td><td class="positive-text">+3.3%</td><td><span class="outlook-badge positive">Positive</span></td><td>Area expansion and sunflower recovery.</td></tr>
+            <tr><td><strong>Ukraine</strong><small>JRC MARS</small></td><td>Winter crops</td><td>Qualitative</td><td>—</td><td><span class="outlook-badge fair">Favourable</span></td><td>Conditions supportive as of 15 June.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="revisions">
+      <div class="section-head">
+        <div><p class="eyebrow">RELEASE DELTA</p><h2>What changed since last month</h2></div>
+        <p class="section-intro">Largest revisions versus the previous snapshot. For a monthly forecast series the revision is usually more tradeable than the level.</p>
+      </div>
+      <div id="revisionPanel" aria-live="polite"></div>
+    </section>
+
+    <section class="section sources" id="sources">
+      <div class="section-head">
+        <div><p class="eyebrow">SOURCE LEDGER</p><h2>Every number has a trail</h2></div>
+        <p class="section-intro">Forecasts can change materially. Always check publication dates and the next scheduled release.</p>
+      </div>
+      <div class="source-grid">
+        <a class="source-card" href="https://www.usda.gov/oce/commodity/wasde/wasde0726.txt" target="_blank" rel="noreferrer"><span class="source-logo usda">US</span><div><small>USDA · 10 JUL 2026</small><h3>WASDE 673</h3><p>World and U.S. supply, use, production and stocks.</p></div><b>↗</b></a>
+        <a class="source-card" href="https://agriculture.ec.europa.eu/data-and-analysis/markets/outlook/short-term_en" target="_blank" rel="noreferrer"><span class="source-logo eu">EU</span><div><small>EUROPEAN COMMISSION · SPRING 2026</small><h3>Short-term outlook</h3><p>EU cereals, oilseeds, dairy and meat forecasts.</p></div><b>↗</b></a>
+        <a class="source-card" href="https://joint-research-centre.ec.europa.eu/monitoring-agricultural-resources-mars/jrc-mars-bulletin_en" target="_blank" rel="noreferrer"><span class="source-logo mars">JR</span><div><small>JRC MARS · 22 JUN 2026</small><h3>Crop monitoring</h3><p>Weather, crop condition and yield intelligence.</p></div><b>↗</b></a>
+        <a class="source-card" href="https://www.fao.org/statistics/events/events-detail/amis-market-monitor.-july-2026-update/en" target="_blank" rel="noreferrer"><span class="source-logo fao">FA</span><div><small>FAO AMIS · 03 JUL 2026</small><h3>Market Monitor 140</h3><p>Global wheat, maize, rice and soybean context.</p></div><b>↗</b></a>
+      </div>
+      <div class="method-note"><strong>Method:</strong> Published forecast values are transcribed from the cited official releases. Percentage changes are calculated as (forecast − prior season) ÷ prior season. “World total grains” follows USDA’s definition: wheat, coarse grains and milled rice. EU figures follow the European Commission’s definitions and are not added to USDA world totals. Values may not sum due to rounding.</div>
+    </section>
+    </div>
+
+    <section class="detail-view" id="detailView" hidden aria-live="polite"></section>
+
+    <footer><div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>FieldSignal</span></div><p>Independent compilation of public official forecasts.</p><p>Data snapshot · 22 July 2026</p></footer>
+  </main>
+  <script src="data/fallback.js"></script>
+  <script src="loader.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

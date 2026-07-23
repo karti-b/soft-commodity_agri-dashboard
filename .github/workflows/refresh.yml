@@ -1,0 +1,75 @@
+name: Refresh PSD snapshot
+
+# WASDE lands around the 9th-12th at 12:00 ET, but off-calendar revisions happen.
+# Running daily and committing only on change is cheaper than getting the
+# calendar wrong, and it self-heals if one day's fetch fails.
+on:
+  schedule:
+    - cron: "30 17 * * *"   # 17:30 UTC — after the 12:00 ET WASDE lockup lifts
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r ingest/requirements.txt
+
+      - name: Verify commodity codes still resolve
+        env:
+          PSD_API_KEY: ${{ secrets.PSD_API_KEY }}
+        run: python ingest/psd_fetch.py --verify-codes
+
+      - name: Fetch balance sheets
+        env:
+          PSD_API_KEY: ${{ secrets.PSD_API_KEY }}
+        run: python ingest/psd_fetch.py --out data/snapshot.json
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data/ ; then
+            echo "no change — nothing to commit"
+            exit 0
+          fi
+          git config user.name  "fieldsignal-bot"
+          git config user.email "actions@github.com"
+          git add data/
+          git commit -m "data: PSD refresh $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Summarise revisions
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path("data/snapshot.json")
+          if not p.exists():
+              raise SystemExit
+          revs = json.loads(p.read_text()).get("revisions", [])[:10]
+          print("## Largest revisions this release\n")
+          if not revs:
+              print("None.")
+          for r in revs:
+              print(f"- `{r['commodity']}` / {r['country']} / {r['field']}: "
+                    f"{r['prev']} → {r['curr']} ({r['pct']:+.1f}%)")
+          PY
+
+      - name: Open an issue if ingest failed
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `PSD ingest failed ${new Date().toISOString().slice(0,10)}`,
+              body: `The scheduled refresh failed. The dashboard is still serving the previous snapshot.\n\n[Run log](${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId})`
+            })
